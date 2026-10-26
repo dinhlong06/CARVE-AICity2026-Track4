@@ -1,6 +1,6 @@
 # CARVE — Consensus-Aware Retrieve-and-Verify Ensemble
 
-**Track 4 — Text-based Person Anomaly Search** · AI City Challenge 2026 / ECCV · **Team Artiz**.
+**Challenge Track 4 — Text-Based Person Re-Identification (Sim2Real)** · AI City Challenge 2026 / ECCV · **Team Artiz**.
 
 Clean, self-contained package to **reproduce, train, and evaluate** our best submission. Isolated
 from the working repos — no stale code or tuned state.
@@ -13,6 +13,10 @@ different-family multimodal LLMs verifies them. Agreement is domain-invariant, w
 ## Result
 
 **#14 on the official Track-4 leaderboard** — **R@1 82.2042 / mAP 88.0971**.
+
+### Official leaderboard evidence
+
+- [AI City Challenge 2026 official leaderboard](https://eval.aicitychallenge.org/aicity2026/submission/leaderboard) — Track 4, Team **Artiz** (Team ID **40**), rank **#14**; R@1 **82.2042**, mAP **88.0971**.
 
 - **Compliance:** Track-4 synthetic-data-only. No test data / `gt.json` touches training or
   hyper-parameter selection. Fusion is a synthetic-trained **LambdaMART**; Stage-2 uses **default**
